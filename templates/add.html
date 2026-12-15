@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>addmarks</title>
+</head>
+<body>
+    <h1>add marks form</h1>
+
+<form method="POST">
+    {% csrf_token %}
+    {{kr.as_p}}
+    <a href="{% url 'cry' %}">back</a>
+    <input type="submit" value="create">
+</form>
+
+</body>
+</html>
