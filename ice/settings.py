@@ -86,8 +86,8 @@ DATABASES = {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': 'neondb',
         'USER': 'neondb_owner',
-        'PASSWORD': 'npg_cDdl38gVCQLr',
-        'HOST': 'ep-still-wave-bi4rm0of-pooler.c-5.ap-southeast-1.aws.neon.tech',
+        'PASSWORD': 'npg_4kYZNW5gIOAm',
+        'HOST': 'ep-shy-frost-bi9xp4vm-pooler.c-5.ap-southeast-1.aws.neon.tech',
         'PORT': 5432,
     }
 }
